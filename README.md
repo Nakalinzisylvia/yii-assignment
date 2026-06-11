@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Yii2 Assignment
 
 Three tasks built with **PHP + Yii2 Framework + PostgreSQL**:
@@ -151,3 +152,7 @@ RETURNING *;
 ```
 
 `SKIP LOCKED` ensures each worker picks a **unique** job with no blocking or deadlocks, making this suitable for high-throughput multi-worker environments.
+=======
+# yii-assignment
+take home assignment from serveSpace
+>>>>>>> 23ac8dd76b7e5e25514d3b62b92c7920422c5d01
