@@ -16,6 +16,12 @@ $config = [
             'cookieValidationKey' => 'your-secret-key-change-me',
             'enableCsrfValidation' => true,
         ],
+        'components' => [
+    'assetManager' => [
+        'basePath' => '@webroot/assets',
+        'baseUrl' => '@web/assets',
+    ],
+],
         'cache' => [
             'class' => 'yii\caching\FileCache',
         ],
