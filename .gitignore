@@ -1,0 +1,7 @@
+/vendor/
+/runtime/
+/web/assets/
+*.log
+config/db.php
+.env
+composer.lock

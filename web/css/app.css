@@ -1,0 +1,51 @@
+/* Yii2 Assignment — Custom Styles */
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main { flex: 1; }
+
+/* Card tweaks */
+.card {
+    border-radius: 0.75rem;
+}
+.card-header {
+    border-radius: 0.75rem 0.75rem 0 0 !important;
+    font-weight: 600;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+}
+
+/* Login card */
+#login-form .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* Table */
+.table th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6c757d;
+}
+
+/* Truncate long URLs */
+.text-truncate { max-width: 250px; }
+
+/* Monospace payload */
+.font-monospace { font-size: 0.8rem; }
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .display-6 { font-size: 1.75rem; }
+    .card-body { padding: 1rem; }
+}
